@@ -1,0 +1,20 @@
+name: Build Lazy APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-lazy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Lazy JIT APK
+        run: ./build.sh --lazy
+
+      - name: Upload Lazy APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AssassinsCreed2-Android-lazy
+          path: out/*-lazy.apk
