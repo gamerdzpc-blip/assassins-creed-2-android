@@ -32,7 +32,7 @@ import java.util.zip.ZipInputStream;
  */
 final class GameImporter {
     /** AssassinsCreedIIGame.exe the code was recompiled from (PC Steam). */
-    static final String EXE_SHA256 = "a4ba454b0e2a9190a42db631574b694cc0dbdcec750106c1b0364b70a6e4d17e";   // AssassinsCreedIIGame.exe, Steam
+    static final String EXE_SHA256 = "5e91a59ae3e086954426adaf9bc922df062c265d1be64e7f79e11df2b2412252";   // AssassinsCreedIIGame.exe, Steam
     static final String MARKER = ".import-ok";
 
     interface Progress { void update(String file, long done, long total, long bytesPerSecond); }
